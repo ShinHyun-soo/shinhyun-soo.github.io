@@ -4,7 +4,7 @@ layout: homepage
 
 ## About Me
 
-I am  a Graudate Student in the Department of Applied Artificial Intelligence at Hansung University. My research focuses on devloping self corection AI systems.
+I am a Graduate Student in the Department of Applied Artificial Intelligence at Hansung University. My research focuses on developing self-correction AI systems.
 
 ## News
 
