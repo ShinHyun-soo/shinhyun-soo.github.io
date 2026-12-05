@@ -1,7 +1,7 @@
-<h2 id="awards">Awards</h2>
+<h2 id="competitions">Competitions</h2>
 
 <div class="awards">
-  {% for award in site.data.awards.main %}
+  {% for award in site.data.competitions.main %}
   <div class="award-row">
     <div class="award-content">
       <div class="award-title">{{ award.title }}</div>
