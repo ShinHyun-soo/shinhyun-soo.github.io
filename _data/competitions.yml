@@ -1,16 +1,23 @@
+# rank and entrants give the large figure and the "Top x%" line (computed).
 main:
 
   - title: Encouragement Prize
-    challenge: Deepfake Detection Challenge (4/458, Top 0.9%)
+    challenge: Deepfake Detection Challenge
+    rank: 4
+    entrants: 458
     issuer: Hecto Co., Ltd.
-    date: Mar. 2026
+    date: Mar 2026
 
   - title: Sponsorship Prize
-    challenge: Generated Text Distinguish Challenge (12/271, Top 4.4%)
+    challenge: Generated Text Distinguish Challenge
+    rank: 12
+    entrants: 271
     issuer: DEEPNOID Inc.
-    date: Aug. 2025
+    date: Aug 2025
 
   - title: Excellence Prize
-    challenge: Medical AI Challenge (2/266, Top 0.8%)
+    challenge: Medical AI Challenge
+    rank: 2
+    entrants: 266
     issuer: Korea University Medicine
-    date: Nov. 2024
+    date: Nov 2024

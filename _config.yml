@@ -1,50 +1,39 @@
-# Basic Information 
+# Basic information
 title: Hyunsoo Shin
+name_native: 신현수            # shown next to your name; delete the line to hide it
 position: M.S. Candidate
+department: Applied Artificial Intelligence
 affiliation: Hansung University
+affiliation_link: https://www.hansung.ac.kr
+location: Seoul, South Korea
 email: hs.shin (at) hansung.ac.kr
+lang: en
 
-# Search Engine Optimization (SEO)
-# The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: Hyunsoo Shin
-description: Hyunsoo Shin Hompage.
+# Search engines and link previews
+url: https://shinhyun-soo.github.io
 canonical: https://shinhyun-soo.github.io/
+keywords: Hyunsoo Shin, 신현수, Hansung University, Visual Intelligence Lab, deepfake detection, computer vision
+description: Hyunsoo Shin is an M.S. candidate in Applied Artificial Intelligence at Hansung University, working on self-correcting AI systems.
 
-# Links 
-# If you don't need one of them, you may delete the corresponding line.
+# Links (delete a line to hide that button)
 google_scholar: https://scholar.google.com/citations?user=Iko8DQ8AAAAJ
-cv_link: assets/files/curriculum_vitae.pdf
+cv_link: /assets/files/curriculum_vitae.pdf
 github_link: https://github.com/shinhyun-soo
 linkedin: https://www.linkedin.com/in/hyunsoo-shin-7412b7253/
 #twitter: https://twitter.com/
 
-# Images (e.g., your profile picture and your website's favicon) 
-# "favicon" and "favicon_dark" are used for the light and dark modes, respectively. 
-avatar: ./assets/img/avatar.png
-favicon: ./assets/img/favicon.png
-favicon_dark: ./assets/img/favicon-dark.png
+# Images
+avatar: /assets/img/avatar.png                 # used for link previews
+avatar_patches: /assets/img/avatar_patches.webp # the patch portrait at the top of the page
+favicon: /assets/img/favicon.png
+favicon_dark: /assets/img/favicon-dark.png
 
-# Footnote
-# You may use the option to disable the footnote, "Powered by Jekyll and Minimal Light theme."
-enable_footnote: true
+# Google Analytics 4 measurement ID (starts with G-). The old UA- IDs no longer collect data.
+#google_analytics: G-XXXXXXXXXX
 
-# Auto Dark Mode
-# You may use the option to disable the automatic dark theme
-auto_dark_mode: false
+markdown: kramdown
 
-# Font
-# You can use this option to choose between Serif or Sans Serif fonts.
-font: "Serif" # or "Sans Serif"
-
-# Google Analytics ID
-# Please remove this if you don't use Google Analytics
-google_analytics: UA-111540567-4
-
-# Use this project as a remote theme for GitHub Pages
-# See the guide here: https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/adding-a-theme-to-your-github-pages-site-using-jekyll
-remote_theme: yaoyao-liu/minimal-light
-
-# The following files will be removed from the generated website.
+# These files are not published.
 exclude:
   - Gemfile
   - Gemfile.lock

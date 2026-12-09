@@ -1,0 +1,50 @@
+<section class="sec" id="publications" aria-labelledby="h-pubs">
+  <h2 id="h-pubs">Publications</h2>
+  <div class="body">
+    <ol class="pubs">
+      {% for p in site.data.publications.main %}
+      {% assign pid = p.id | default: forloop.index | prepend: 'pub-' %}
+      <li class="pub" id="{{ pid }}">
+        <div class="pub-fig">
+          {% if p.image %}
+          <button class="thumb" type="button" data-full="{{ p.image | relative_url }}" data-caption="{{ p.title | escape }}" aria-label="Enlarge the figure of {{ p.title | escape }}">
+            <img src="{{ p.thumb | default: p.image | relative_url }}" alt="" loading="lazy" decoding="async">
+            {% if p.conference_short %}<span class="badge">{{ p.conference_short }}</span>{% endif %}
+          </button>
+          {% else %}
+          <div class="tile" aria-hidden="true">
+            <span class="tile-label">{{ p.tile | default: p.conference_short }}</span>
+            {% for i in (1..48) %}{% assign k = i | times: 7 | modulo: 11 %}<i{% if k < 3 %} class="u"{% endif %}></i>{% endfor %}
+          </div>
+          {% endif %}
+        </div>
+
+        <div class="pub-meta">
+          <h3 class="ptitle">{% if p.pdf %}<a href="{{ p.pdf }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h3>
+          <p class="authors">{{ p.authors }}</p>
+          {% if p.conference %}<p class="venue"><em>{{ p.conference }}</em>{% if p.year %} ({{ p.year }}){% endif %}</p>{% endif %}
+
+          <div class="acts">
+            {% if p.notes %}<span class="status">{{ p.notes }}</span>{% endif %}
+            {% if p.pdf %}<a class="btn" href="{{ p.pdf }}"><i class="fa-regular fa-file-lines" aria-hidden="true"></i>Paper</a>{% endif %}
+            {% if p.code %}<a class="btn" href="{{ p.code }}"><i class="fa-solid fa-code" aria-hidden="true"></i>Code</a>{% endif %}
+            {% if p.page %}<a class="btn" href="{{ p.page }}"><i class="fa-solid fa-globe" aria-hidden="true"></i>Project page</a>{% endif %}
+            {% if p.bibtex_entry %}<button class="btn" type="button" data-bib="bib-{{ pid }}" aria-expanded="false" aria-controls="bib-{{ pid }}"><i class="fa-solid fa-quote-right" aria-hidden="true"></i>BibTeX</button>
+            {% elsif p.bibtex %}<a class="btn" href="{{ p.bibtex }}"><i class="fa-solid fa-quote-right" aria-hidden="true"></i>BibTeX</a>{% endif %}
+            {% if p.doi %}<a class="doi" href="https://doi.org/{{ p.doi }}">doi:{{ p.doi }}</a>{% endif %}
+            {% for t in p.tags %}<span class="tag">{{ t }}</span>{% endfor %}
+          </div>
+
+          {% if p.bibtex_entry %}
+          <div class="bib" id="bib-{{ pid }}" hidden>
+            <pre><code>{{ p.bibtex_entry | strip | escape }}</code></pre>
+            <button class="copy" type="button">Copy BibTeX</button>
+          </div>
+          {% endif %}
+        </div>
+      </li>
+      {% endfor %}
+    </ol>
+    <p class="legend"><span>† Equal contribution</span><span>* Corresponding author</span></p>
+  </div>
+</section>
