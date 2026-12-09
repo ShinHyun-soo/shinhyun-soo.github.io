@@ -3,8 +3,9 @@ main:
   - school: Hansung University
     location: Seoul, South Korea
     status: Present
-    role: Graduate Student
-    advisor: Professor Heeseok Oh
-    lab: Visual Intelligence Lab.
+    role: M.S. Candidate
+    department: Department of Applied Artificial Intelligence
+    advisor: Prof. Heeseok Oh
+    lab: Visual Intelligence Lab
     lab_url: https://sites.google.com/view/hs-vilab
     logo: /assets/img/hsu-logo.jpg

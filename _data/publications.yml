@@ -1,37 +1,37 @@
+# Fields
+#   id            anchor for links such as #pub-vssrt
+#   image         figure opened when the thumbnail is clicked; thumb is the small version
+#   tile          short name shown when there is no figure
+#   notes         status such as "Under review"
+#   bibtex_entry  shown in place with a Copy button (bibtex: still accepts a URL)
 main:
 
-  - title: "VSSRT: Universal Deepfake Detector via Spurious-Resistant Transformation of Visual-Semantic Features"
+  - id: vssrt
+    title: "VSSRT: Universal Deepfake Detector via Spurious-Resistant Transformation of Visual-Semantic Features"
     authors: <strong>Hyunsoo Shin</strong>, Heeseok Oh*
-    notes: Under Review
+    tile: VSSRT
+    notes: Under review
 
-  - title: From Histology to Spatial Transcriptomics:Establishing a Lightweight Single-Patch Baseline
+  - id: histology-st
+    title: "From Histology to Spatial Transcriptomics: Establishing a Lightweight Single-Patch Baseline"
     authors: Hyungyum Jang†, <strong>Hyunsoo Shin†</strong>, Hawon Lee, Yena Jang, Sunghoon Jung*, Minji Jeon*
-    conference_short: BMC Bioinf.
-    conference: BioMed Central Ltd. Bioinformatics <strong>(BMC Bioinformatics)</strong>, 2026.
+    conference_short: BMC Bioinformatics
+    conference: BMC Bioinformatics 27, 168
+    year: 2026
+    tags: [SCIE]
     pdf: https://rdcu.be/fjuAv
     code: https://github.com/KU-MedAI/MAI-spatial-transcriptomics
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:-mwxFpvnTyUJ:scholar.google.com/&output=citation&scisdr=Cli2oAXvENPXodfZZvU:AFyMTJUAAAAAahLffvUBwTqNaHGs5nNcfGPwoUM&scisig=AFyMTJUAAAAAahLffqlvYat0fyEmwCaafb-faNU&scisf=4&ct=citation&cd=-1&hl=ko&scfhb=1
-    image: ./assets/img/teaser_mai.png
-
-
-
-  # - title: Continual Learning for Abdominal Multi-Organ and Tumor Segmentation
-  #   authors: Yixiao Zhang, Xinyi Li, Huimiao Chen, Alan Yuille, <strong>Yaoyao Liu*</strong>, Zongwei Zhou* (*Corresponding authors)
-  #   conference_short: MICCAI
-  #   conference: International Conference on Medical Image Computing and Computer-Assisted Intervention <strong>(MICCAI)</strong>, 2023.
-  #   pdf: https://arxiv.org/pdf/2306.00988.pdf
-  #   code: https://github.com/MrGiovanni/ContinualLearning
-  #   bibtex: https://bib.yliu.me/MICCAI23.txt
-  #   image: ./assets/img/teaser_example_2.png
-  #   notes: Early Accept
-
-  # - title: "Mnemonics Training: Multi-Class Incremental Learning without Forgetting"
-  #   authors: <strong>Yaoyao Liu</strong>, Yuting Su, An-An Liu, Bernt Schiele, Qianru Sun
-  #   conference_short: CVPR
-  #   conference: IEEE/CVF Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong>, 2020.
-  #   pdf: https://arxiv.org/pdf/2002.10211.pdf
-  #   code: https://github.com/yaoyao-liu/class-incremental-learning/tree/main/mnemonics-training
-  #   page: https://class-il.mpi-inf.mpg.de/mnemonics/
-  #   bibtex: https://class-il.mpi-inf.mpg.de/mnemonics/
-  #   notes: Oral Presentation
-  #   image: ./assets/img/teaser_example.png
+    doi: 10.1186/s12859-026-06447-7
+    image: /assets/img/teaser_mai_full.jpg
+    thumb: /assets/img/teaser_mai_thumb.jpg
+    bibtex_entry: |
+      @article{jang2026histology,
+        title     = {From histology to spatial transcriptomics: establishing a lightweight single-patch baseline},
+        author    = {Jang, Hyungyum and Shin, Hyunsoo and Lee, Hawon and Jang, Yena and Jung, Sunghoon and Jeon, Minji},
+        journal   = {BMC Bioinformatics},
+        volume    = {27},
+        pages     = {168},
+        year      = {2026},
+        publisher = {Springer},
+        doi       = {10.1186/s12859-026-06447-7}
+      }

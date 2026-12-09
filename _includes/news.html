@@ -1,0 +1,13 @@
+<section class="sec" id="news" aria-labelledby="h-news">
+  <h2 id="h-news">News</h2>
+  <div class="body">
+    <ul class="dated">
+      {% for n in site.data.news %}
+      <li>
+        <span class="date">{{ n.date }}</span>
+        <span class="text">{{ n.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>

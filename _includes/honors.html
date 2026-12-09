@@ -1,0 +1,17 @@
+<section class="sec" id="honors" aria-labelledby="h-hon">
+  <h2 id="h-hon">Honors &amp; scholarships</h2>
+  <div class="body">
+    <ul class="dated">
+      {% for h in site.data.honors.main %}
+      <li>
+        <span class="date">{{ h.date }}</span>
+        <span class="text">
+          <strong class="honor">{{ h.title }}</strong>
+          <span class="small">{{ h.issuer }}</span>
+          {% if h.description %}<span class="desc">{{ h.description }}</span>{% endif %}
+        </span>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>

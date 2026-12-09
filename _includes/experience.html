@@ -1,0 +1,16 @@
+<section class="sec" id="experience" aria-labelledby="h-exp">
+  <h2 id="h-exp">Research experience</h2>
+  <div class="body">
+    {% for e in site.data.experience.main %}
+    <div class="exp">
+      {% if e.logo %}<img class="logo" src="{{ e.logo | relative_url }}" alt="" width="64" height="64" loading="lazy">{% endif %}
+      <div class="exp-main">
+        <h3 class="school">{{ e.school }}</h3>
+        <p>{{ e.role }}{% if e.department %}, {{ e.department }}{% endif %}</p>
+        <p>{% if e.lab_url %}<a href="{{ e.lab_url }}">{{ e.lab }}</a>{% else %}{{ e.lab }}{% endif %}{% if e.advisor %}, advised by {{ e.advisor }}{% endif %}</p>
+      </div>
+      <p class="exp-side">{{ e.location }}<br>{{ e.status }}</p>
+    </div>
+    {% endfor %}
+  </div>
+</section>

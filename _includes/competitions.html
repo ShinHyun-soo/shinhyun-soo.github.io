@@ -1,0 +1,23 @@
+<section class="sec" id="competitions" aria-labelledby="h-comp">
+  <h2 id="h-comp">Competitions</h2>
+  <div class="body">
+    <ul class="ranks">
+      {% for c in site.data.competitions.main %}
+      <li>
+        {% if c.rank %}
+        <p class="rank" aria-label="Ranked {{ c.rank }} of {{ c.entrants }} teams">
+          <span class="rank-n">{{ c.rank }}</span><span class="rank-of">/{{ c.entrants }}</span>
+          {% if c.top %}{% assign top = c.top %}{% else %}{% assign top = c.rank | times: 1000.0 | divided_by: c.entrants | round | divided_by: 10.0 %}{% endif %}
+          <span class="rank-top">Top {{ top }}%</span>
+        </p>
+        {% endif %}
+        <div>
+          <h3 class="prize">{{ c.title }}</h3>
+          <p>{{ c.challenge }}</p>
+          <p class="small">{{ c.issuer }}, {{ c.date }}</p>
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
