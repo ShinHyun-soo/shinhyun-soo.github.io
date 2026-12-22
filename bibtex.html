@@ -1,0 +1,18 @@
+---
+layout: null
+---
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'en' }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BibTeX | {{ site.title }}</title>
+</head>
+<body>
+{%- for p in site.data.publications.main %}
+{%- if p.bibtex_entry %}
+<pre id="{{ p.id | default: forloop.index }}">{{ p.bibtex_entry | strip | escape }}</pre>
+{%- endif %}
+{%- endfor %}
+</body>
+</html>

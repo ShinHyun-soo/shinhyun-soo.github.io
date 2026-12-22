@@ -1,11 +1,6 @@
 # Basic information
 title: Hyunsoo Shin
-name_native: 신현수            # shown next to your name; delete the line to hide it
-position: M.S. Candidate
-department: Applied Artificial Intelligence
 affiliation: Hansung University
-affiliation_link: https://www.hansung.ac.kr
-location: Seoul, South Korea
 email: hs.shin (at) hansung.ac.kr
 lang: en
 
@@ -15,8 +10,9 @@ canonical: https://shinhyun-soo.github.io/
 keywords: Hyunsoo Shin, 신현수, Hansung University, Visual Intelligence Lab, deepfake detection, computer vision
 description: Hyunsoo Shin is an M.S. candidate in Applied Artificial Intelligence at Hansung University, working on self-correcting AI systems.
 
-# Links (delete a line to hide that button)
+# Links (delete a line to hide that link)
 google_scholar: https://scholar.google.com/citations?user=Iko8DQ8AAAAJ
+orcid: https://orcid.org/0009-0008-0259-5657
 cv_link: /assets/files/curriculum_vitae.pdf
 github_link: https://github.com/shinhyun-soo
 linkedin: https://www.linkedin.com/in/hyunsoo-shin-7412b7253/
@@ -24,7 +20,6 @@ linkedin: https://www.linkedin.com/in/hyunsoo-shin-7412b7253/
 
 # Images
 avatar: /assets/img/avatar.png                 # used for link previews
-avatar_patches: /assets/img/avatar_patches.webp # the patch portrait at the top of the page
 favicon: /assets/img/favicon.png
 favicon_dark: /assets/img/favicon-dark.png
 

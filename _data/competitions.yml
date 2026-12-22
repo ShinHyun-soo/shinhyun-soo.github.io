@@ -1,4 +1,4 @@
-# rank and entrants give the large figure and the "Top x%" line (computed).
+# rank and entrants give "ranked 4/458, top 0.9%" (the percentage is computed).
 main:
 
   - title: Encouragement Prize
