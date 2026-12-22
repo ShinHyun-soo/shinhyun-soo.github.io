@@ -1,21 +1,19 @@
 # Fields
 #   id            anchor for links such as #pub-vssrt
-#   image         figure opened when the thumbnail is clicked; thumb is the small version
-#   tile          short name shown when there is no figure
+#   conference    shown as "In: ..." together with year and tags
 #   notes         status such as "Under review"
-#   bibtex_entry  shown in place with a Copy button (bibtex: still accepts a URL)
+#   pdf, code, page, image, doi    shown as [paper] [code] [project page] [figure] [doi]
+#   bibtex_entry  goes to bibtex.html, linked as [bibtex] (bibtex: still accepts a URL)
 main:
 
   - id: vssrt
     title: "VSSRT: Universal Deepfake Detector via Spurious-Resistant Transformation of Visual-Semantic Features"
     authors: <strong>Hyunsoo Shin</strong>, Heeseok Oh*
-    tile: VSSRT
     notes: Under review
 
   - id: histology-st
     title: "From Histology to Spatial Transcriptomics: Establishing a Lightweight Single-Patch Baseline"
     authors: Hyungyum Jang†, <strong>Hyunsoo Shin†</strong>, Hawon Lee, Yena Jang, Sunghoon Jung*, Minji Jeon*
-    conference_short: BMC Bioinformatics
     conference: BMC Bioinformatics 27, 168
     year: 2026
     tags: [SCIE]
@@ -23,7 +21,6 @@ main:
     code: https://github.com/KU-MedAI/MAI-spatial-transcriptomics
     doi: 10.1186/s12859-026-06447-7
     image: /assets/img/teaser_mai_full.jpg
-    thumb: /assets/img/teaser_mai_thumb.jpg
     bibtex_entry: |
       @article{jang2026histology,
         title     = {From histology to spatial transcriptomics: establishing a lightweight single-patch baseline},
