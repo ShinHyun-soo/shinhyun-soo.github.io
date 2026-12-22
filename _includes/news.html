@@ -1,6 +1,0 @@
-<p id="news">News:</p>
-<ul>
-{%- for n in site.data.news %}
-<li>{{ n.date }}: {{ n.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
-{%- endfor %}
-</ul>
