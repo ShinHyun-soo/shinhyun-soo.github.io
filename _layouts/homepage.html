@@ -24,13 +24,16 @@
 <body>
 
 <h3>Hello</h3>
-<p>Welcome to the website of {{ site.title }}{% if site.name_native %} (<span lang="ko">{{ site.name_native }}</span>){% endif %}.</p>
+<p>Welcome to the website of {{ site.title }}.</p>
 
 <h3 id="about">About me</h3>
 {{ content | strip }}
 <p>
 {%- if site.google_scholar %}
 [<a href="{{ site.google_scholar }}">Google Scholar</a>]
+{%- endif %}
+{%- if site.orcid %}
+[<a href="{{ site.orcid }}">ORCID</a>]
 {%- endif %}
 {%- if site.cv_link %}
 [<a href="{{ site.cv_link | relative_url }}">CV</a>]

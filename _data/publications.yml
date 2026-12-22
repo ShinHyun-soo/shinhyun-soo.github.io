@@ -2,7 +2,7 @@
 #   id            anchor for links such as #pub-histology-st
 #   conference    shown as "In: ..." together with year and tags
 #   notes         status such as "Under review"
-#   pdf, code, page, image, doi    shown as [paper] [code] [project page] [figure] [doi]
+#   pdf, code, page, doi    shown as [paper] [code] [project page] [doi]
 #   bibtex_entry  goes to bibtex.html, linked as [bibtex] (bibtex: still accepts a URL)
 main:
 
@@ -15,7 +15,6 @@ main:
     pdf: https://rdcu.be/fjuAv
     code: https://github.com/KU-MedAI/MAI-spatial-transcriptomics
     doi: 10.1186/s12859-026-06447-7
-    image: /assets/img/teaser_mai_full.jpg
     bibtex_entry: |
       @article{jang2026histology,
         title     = {From histology to spatial transcriptomics: establishing a lightweight single-patch baseline},

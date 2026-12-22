@@ -6,7 +6,6 @@
 {%- if p.pdf %} [<a href="{{ p.pdf }}">paper</a>]{% endif %}
 {%- if p.code %} [<a href="{{ p.code }}">code</a>]{% endif %}
 {%- if p.page %} [<a href="{{ p.page }}">project page</a>]{% endif %}
-{%- if p.image %} [<a href="{{ p.image | relative_url }}">figure</a>]{% endif %}
 {%- if p.doi %} [<a href="https://doi.org/{{ p.doi }}">doi</a>]{% endif %}
 {%- if p.bibtex_entry %} [<a href="{{ '/bibtex.html' | relative_url }}#{{ pid }}">bibtex</a>]
 {%- elsif p.bibtex %} [<a href="{{ p.bibtex }}">bibtex</a>]{% endif %}
