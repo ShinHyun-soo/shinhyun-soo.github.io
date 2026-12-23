@@ -1,9 +1,11 @@
+# news is an article about the award, shown as [news]; delete the line to hide it.
 main:
 
   - title: Master’s Excellence Scholarship (Science & Engineering)
     description: Selected for a national scholarship supporting outstanding master’s students in science and engineering.
     issuer: Korea Student Aid Foundation
     date: Jul 2026
+    news: https://hansung.ac.kr/gshansung/3459/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGZ3NoYW5zdW5nJTJGMTkwNiUyRjIyNTA5MyUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2ZmluZFR5cGUlM0QlMjZmaW5kV29yZCUzRCUyNmZpbmRDbFNlcSUzRCUyNmZpbmRPcG53cmQlM0QlMjZyZ3NCZ25kZVN0ciUzRCUyNnJnc0VuZGRlU3RyJTNEJTI2cGFzc3dvcmQlM0QlMjY%3D
 
   - title: Achievement Award
     issuer: Hansung University

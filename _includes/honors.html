@@ -5,6 +5,9 @@
 {{ h.issuer }}, {{ h.date }}
 {%- if h.description %}<br>
 {{ h.description }}
+{%- endif %}
+{%- if h.news %}<br>
+[<a href="{{ h.news }}">news</a>]
 {%- endif %}</p></li>
 {%- endfor %}
 </ul>
