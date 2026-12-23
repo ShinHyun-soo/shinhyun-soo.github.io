@@ -4,6 +4,9 @@
 {%- if c.top %}{% assign top = c.top %}{% elsif c.rank %}{% assign top = c.rank | times: 1000.0 | divided_by: c.entrants | round | divided_by: 10.0 %}{% endif %}
 <li><p><b>{{ c.challenge }}</b><br>
 {{ c.title }}{% if c.rank %} (ranked {{ c.rank }}/{{ c.entrants }}, top {{ top }}%){% endif %}<br>
-{{ c.issuer }}, {{ c.date }}</p></li>
+{{ c.issuer }}, {{ c.date }}
+{%- if c.news %}<br>
+[<a href="{{ c.news }}">news</a>]
+{%- endif %}</p></li>
 {%- endfor %}
 </ul>

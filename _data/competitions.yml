@@ -1,4 +1,5 @@
 # rank and entrants give "ranked 4/458, top 0.9%" (the percentage is computed).
+# news is an article about the competition, shown as [news]; delete the line to hide it.
 main:
 
   - title: Encouragement Prize
@@ -7,6 +8,7 @@ main:
     entrants: 458
     issuer: Hecto Co., Ltd.
     date: Mar 2026
+    news: https://www.hecto.co.kr/news/515
 
   - title: Sponsorship Prize
     challenge: Generated Text Distinguish Challenge
@@ -14,6 +16,7 @@ main:
     entrants: 271
     issuer: DEEPNOID Inc.
     date: Aug 2025
+    news: https://www.donga.com/news/It/article/all/20250813/132178039/1
 
   - title: Excellence Prize
     challenge: Medical AI Challenge
@@ -21,3 +24,4 @@ main:
     entrants: 266
     issuer: Korea University Medicine
     date: Nov 2024
+    news: https://www.joongang.co.kr/article/25294920
